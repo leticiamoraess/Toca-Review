@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121117"><title>Toca-Review — música é conversa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="Toca-Review início"><span class="brand-mark">♫</span><span>toca<span class="brand-light">review</span><small>música é conversa</small></span></a>
+    <div class="nav-label">MENU</div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="home"><span>◈</span> Início <kbd>01</kbd></button>
+      <button class="nav-item" data-page="explore"><span>⌕</span> Explorar <kbd>02</kbd></button>
+      <button class="nav-item" data-page="ranking"><span>↗</span> Mais bem avaliados <kbd>03</kbd></button>
+      <button class="nav-item" data-page="history"><span>◷</span> Meu histórico <kbd>04</kbd></button>
+      <button class="nav-item" data-page="profile"><span>◎</span> Meu perfil <kbd>05</kbd></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-user"><div class="avatar avatar-me">L</div><div><strong id="sidebar-name">Letícia</strong><small>Ouvinte desde hoje</small></div><button id="logout" title="Sair">↗</button></div><p class="side-note">Feito no Brasil, para quem vive música. <span>♡</span></p></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb">TOCA-REVIEW <span>/</span> <b id="page-breadcrumb">INÍCIO</b></div><div class="top-actions"><label class="searchbox"><span>⌕</span><input id="global-search" placeholder="Buscar artista, álbum ou música..." aria-label="Buscar no catálogo"><kbd>⌘ K</kbd></label><button class="avatar avatar-me top-avatar" id="top-profile" title="Meu perfil">L</button></div></header>
+    <section id="page-content" class="page-content"></section>
+    <footer>TOCA-REVIEW <span>•</span> UM PROJETO BRASILEIRO FEITO DE SOM E MEMÓRIA</footer>
+  </main>
+  <dialog id="review-dialog" class="modal"><form id="review-form" method="dialog"><button class="modal-close" type="button" data-close>×</button><p class="eyebrow">SUA OPINIÃO IMPORTA</p><h2 id="review-title">Como foi ouvir?</h2><p class="modal-sub" id="review-subtitle"></p><input type="hidden" id="review-target"><input type="hidden" id="review-kind"><label class="field-label">Sua nota <span>0,5 a 5 estrelas</span></label><div class="star-picker" id="star-picker" role="radiogroup" aria-label="Nota"></div><input type="hidden" id="review-rating" value="4"><label class="field-label" for="review-text">Resenha <span>opcional</span></label><textarea id="review-text" rows="5" maxlength="1200" placeholder="O que essa música ou álbum despertou em você?"></textarea><div class="modal-actions"><button type="button" class="btn ghost" data-close>Cancelar</button><button type="submit" class="btn primary">Publicar avaliação ↗</button></div></form></dialog>
+  <dialog id="auth-dialog" class="modal"><form id="auth-form" method="dialog"><button class="modal-close" type="button" data-close>×</button><p class="eyebrow">BEM-VINDA À COMUNIDADE</p><h2>Entre na conversa.</h2><p class="modal-sub">Este MVP usa um perfil local de demonstração.</p><label class="field-label" for="auth-name">Seu nome</label><input class="text-input" id="auth-name" required maxlength="70" value="Letícia"><div class="modal-actions"><button type="button" class="btn ghost" data-close>Agora não</button><button class="btn primary" type="submit">Continuar ↗</button></div></form></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
