@@ -31,3 +31,6 @@ O botão de avaliar música na tracklist usa o álbum/faixa como identificação
 - `styles.css` — visual responsivo
 - `app.js` — estado, dados de demonstração e interações
 - `database.sql` — modelo relacional MySQL 8
+
+## Imagem da Interface
+<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/e02ddfcd-595c-4e12-bae5-867aa7fff3f4" />
